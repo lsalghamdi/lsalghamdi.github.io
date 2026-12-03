@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #003399; } text { fill: #fbfaf7; }
+    @media (prefers-color-scheme: dark) { rect { fill: #9db3ec; } text { fill: #161513; } }
+  </style>
+  <rect width="64" height="64" rx="16"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="30" font-weight="600" letter-spacing="-1">LA</text>
+</svg>
